@@ -1,0 +1,4 @@
+name: AprilFools
+version: '1.0-SNAPSHOT'
+main: net.jplays.aprilFools.AprilFools
+api-version: '1.21'
